@@ -84,7 +84,7 @@ The historical evidence covers **two basic chat rounds and cache reuse**. The de
 - [Release checklist](docs/RELEASE-CHECKLIST.md): clean-account installs, other devices, full 1M input and long-task stability remain incompletely validated.
 - [Publishing guide](docs/PUBLISHING.md): maintaining the website and public discovery links.
 
-Based on **[Niko1221/Strata](https://github.com/Niko1221/Strata)**, preserving Strata, Project Maya, ggml and dependency attribution and licenses. Maintained by **[Zack_yzq](https://github.com/zackyangzeqi-spec)**; the application display name is **strata_Zackyzq**. This is a free community project, not an official Microsoft, NVIDIA, DeepSeek or Strata release. Adaptation code follows [LICENSE](LICENSE); runtime components and images retain their [asset and third-party terms](docs/ASSETS.md).
+Based on **[Niko1221/Strata](https://github.com/Niko1221/Strata)**, preserving Strata, Project Maya, ggml and dependency attribution and licenses. Maintained by **[Zack_yzq](https://github.com/zackyangzeqi-spec)**; the application display name is **strata_Zackyzq**. This is a free community project, not an official Microsoft, NVIDIA, DeepSeek or Strata release. Zack_yzq’s original adaptation additions are offered under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC.txt) within the [scope in AUTHOR.md](AUTHOR.md). Upstream Strata’s [MIT license](LICENSE), [asset and third-party terms](docs/ASSETS.md), and previously granted licenses are unchanged.
 
 If this helps you, you can star the repository, [follow the maintainer](https://github.com/zackyangzeqi-spec), or share sanitized feedback in [Issues](https://github.com/zackyangzeqi-spec/strata-n1x-Zackyzq/issues). [Voluntary WeChat / Alipay support](sponsorship/README.md) is optional: it is not required to use the project or report problems, and does not purchase support, priority responses or delivery commitments.
 
@@ -190,7 +190,7 @@ flowchart TB
 - [源码构建](docs/BUILD.md)：基于上游 `870aedd9e1ebe1c91f94da93b59af17729f6c5c0` 的补丁；并非已经验证一键构建的完整源码分发。
 - [发布范围](docs/RELEASE-CHECKLIST.md)：独立干净账户、其他机器、完整 1M 输入、长任务稳定性等尚未全面验证。
 
-基于 [Niko1221/Strata](https://github.com/Niko1221/Strata)，保留 Strata、Project Maya、ggml 及依赖归属与许可。维护者为 **[Zack_yzq](https://github.com/zackyangzeqi-spec)**，应用显示名为 **strata_Zackyzq**。这是免费社区项目，不是 Microsoft、NVIDIA、DeepSeek 或 Strata 官方发行版；安装包目前未签名。适配代码按 [LICENSE](LICENSE) 授权，运行库及图片分别遵守 [ASSETS](docs/ASSETS.md) 和第三方许可。
+基于 [Niko1221/Strata](https://github.com/Niko1221/Strata)，保留 Strata、Project Maya、ggml 及依赖归属与许可。维护者为 **[Zack_yzq](https://github.com/zackyangzeqi-spec)**，应用显示名为 **strata_Zackyzq**。这是免费社区项目，不是 Microsoft、NVIDIA、DeepSeek 或 Strata 官方发行版；安装包目前未签名。Zack_yzq 的原创适配增量在 [AUTHOR.md 所列范围](AUTHOR.md)内采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE-MITNC.txt)。上游 Strata 的 [MIT 许可](LICENSE)、[素材与第三方条款](docs/ASSETS.md)以及此前已授出的许可不变。
 
 如果项目帮助你解决了 N1X 本地部署问题，欢迎 Star 收藏，也欢迎[关注 Zack_yzq 的后续项目](https://github.com/zackyangzeqi-spec)、分享具体使用体验，或在 [Issues](https://github.com/zackyangzeqi-spec/strata-n1x-Zackyzq/issues) 留下脱敏反馈。[微信／支付宝自愿支持](sponsorship/README.md) 不作为使用或反馈的前提，也不购买支持、优先回复或交付承诺。
 
